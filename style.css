@@ -1,0 +1,98 @@
+/* Centering & layout */
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  margin: 0;
+  padding: 20px;
+}
+
+h2,
+h3 {
+  text-align: center;
+  color: #222;
+}
+
+/* Button */
+#loadDataBtn {
+  display: block;
+  margin: 15px auto;
+  padding: 10px 25px;
+  border: none;
+  background: #2c3e50;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#loadDataBtn:disabled {
+  background: #777;
+  cursor: not-allowed;
+}
+
+#loadDataBtn:hover:not(:disabled) {
+  background: #1a252f;
+}
+
+/* Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th {
+  background: #1c1c1c;
+  color: white;
+  padding: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+tr:hover {
+  background: #e9f4ff;
+}
+
+/* Tags */
+.tag {
+  display: inline-block;
+  background: #3498db;
+  color: white;
+  padding: 4px 8px;
+  margin: 3px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+/* Thumbnail */
+.thumb {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+/* Todo status */
+.done {
+  color: green;
+  font-weight: bold;
+}
+
+.pending {
+  color: red;
+  font-weight: bold;
+}
